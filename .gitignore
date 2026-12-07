@@ -1,20 +1,18 @@
-# Frontend
-frontend/node_modules/
-frontend/dist/
-
-# Backend
+node_modules/
+dist/
 backend/target/
-backend/.settings/
-backend/.classpath
-backend/.project
-
-# IDE
-.idea/
-.vscode/
-*.iml
-
-# Environment and OS
 .env
 .env.*
+!.env.example
+*.log
 .DS_Store
-Thumbs.db
+.metadata/
+.classpath
+.project
+.settings/
+frontend/src/shopnest-frontend-copy.zip
+frontend/src/shopnest-react-simple.zip
+/ShopNest-Fullstack-WWW.pptx
+/Presentation-Matter.md
+/ShopNest-Presentation.html
+/ShopNest-Presentation.pdf
