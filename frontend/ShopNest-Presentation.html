@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>ShopNest Presentation</title>
+  <style>
+    @page { size: 16in 9in; margin: 0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: #18382a; background: white; }
+    .slide { width: 16in; height: 9in; padding: 0.7in 0.85in; page-break-after: always; position: relative; overflow: hidden; }
+    .slide:last-child { page-break-after: auto; }
+    h1 { font-size: 48px; margin: 0 0 18px; }
+    h2 { font-size: 38px; margin: 0 0 20px; }
+    h3 { font-size: 22px; margin: 12px 0 8px; }
+    p, li { font-size: 21px; line-height: 1.38; }
+    ul { margin: 10px 0 10px 30px; }
+    .eyebrow { color: #df8350; font-size: 16px; font-weight: bold; letter-spacing: 2px; }
+    .subtitle { color: #667267; font-size: 27px; }
+    .title-slide { background: #eff3e8; display: flex; flex-direction: column; justify-content: center; }
+    .title-slide h1 { font-size: 66px; }
+    .title-slide .tag { width: fit-content; background: #193c2b; color: white; border-radius: 20px; padding: 10px 22px; font-size: 18px; }
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+    .grid3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .card { border: 1px solid #dde5d8; border-radius: 14px; padding: 20px; background: #fafbf7; }
+    .card.accent { background: #eff3e8; }
+    .number { display: inline-block; width: 34px; height: 34px; line-height: 34px; text-align: center; border-radius: 50%; background: #cfe492; margin-right: 8px; }
+    .flow { display: flex; align-items: center; justify-content: space-between; margin-top: 54px; }
+    .flow .box { width: 19%; border: 2px solid #193c2b; border-radius: 12px; padding: 24px 12px; text-align: center; background: #f7f9f2; font-size: 20px; }
+    .arrow { font-size: 32px; color: #df8350; }
+    code { font-family: Consolas, monospace; background: #edf1e7; padding: 2px 6px; border-radius: 4px; }
+    pre { background: #193c2b; color: #f6f8f2; border-radius: 12px; padding: 18px 22px; font-size: 16px; line-height: 1.45; overflow: hidden; }
+    table { width: 100%; border-collapse: collapse; font-size: 18px; }
+    th, td { border: 1px solid #ccd6c7; padding: 10px 12px; text-align: left; }
+    th { background: #193c2b; color: white; }
+    .footer { position: absolute; left: 0.85in; right: 0.85in; bottom: 0.32in; display: flex; justify-content: space-between; color: #7a857a; font-size: 14px; }
+    .speaker { background: #f7f9f2; border-left: 6px solid #df8350; padding: 14px 18px; font-size: 19px; }
+  </style>
+</head>
+<body>
+
+<section class="slide title-slide">
+  <p class="tag">Mini Project Presentation</p>
+  <h1>ShopNest</h1>
+  <p class="subtitle">A Beginner-Friendly React Shopping Website</p>
+  <p style="font-size:22px;margin-top:36px;">Presented by: ____________________</p>
+  <p style="font-size:18px;color:#667267;">Course / Batch: ____________________ &nbsp;&nbsp; Date: 1 December 2026</p>
+</section>
+
+<section class="slide">
+  <p class="eyebrow">SLIDE 2</p><h2>Project Introduction</h2>
+  <div class="grid2">
+    <div>
+      <h3>What is ShopNest?</h3>
+      <p>ShopNest is a responsive frontend shopping website developed using React and Vite.</p>
+      <ul>
+        <li>Beginners can browse products</li>
+        <li>Users can search and filter products</li>
+        <li>Cart items can be added or removed</li>
+        <li>A demo checkout is available</li>
+      </ul>
+    </div>
+    <div class="card accent">
+      <h3>Project Objectives</h3>
+      <ul>
+        <li>Understand React components</li>
+        <li>Practice state management</li>
+        <li>Use props and event handling</li>
+        <li>Create a responsive user interface</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer"><span>ShopNest</span><span>2</span></div>
+</section>
+
+<section class="slide">
+  <p class="eyebrow">SLIDE 3</p><h2>Features of the Website</h2>
+  <div class="grid3">
+    <div class="card"><h3>1. Home Page</h3><p>Hero section, store image, and popular products.</p></div>
+    <div class="card"><h3>2. Product Shop</h3><p>Search products and filter by category.</p></div>
+    <div class="card"><h3>3. Product Details</h3><p>View price, rating, image, and description.</p></div>
+    <div class="card"><h3>4. Shopping Cart</h3><p>Add items, change quantity, or remove products.</p></div>
+    <div class="card"><h3>5. Account Page</h3><p>Update profile and save details using LocalStorage.</p></div>
+    <div class="card"><h3>6. Demo Checkout</h3><p>Enter customer details and place a demo order.</p></div>
+  </div>
+  <div class="footer"><span>ShopNest</span><span>3</span></div>
+</section>
+
+<section class="slide">
+  <p class="eyebrow">SLIDE 4</p><h2>Technologies Used</h2>
+  <table>
+    <tr><th>Technology</th><th>Purpose</th></tr>
+    <tr><td>React.js</td><td>Creates reusable components and interactive UI</td></tr>
+    <tr><td>JavaScript (ES6)</td><td>Handles logic, arrays, functions, and events</td></tr>
+    <tr><td>HTML / JSX</td><td>Defines the structure of React components</td></tr>
+    <tr><td>CSS</td><td>Provides design, colors, layout, and responsiveness</td></tr>
+    <tr><td>Vite</td><td>Starts and builds the React application quickly</td></tr>
+    <tr><td>Browser LocalStorage</td><td>Saves cart and profile information</td></tr>
+  </table>
+  <div class="footer"><span>ShopNest</span><span>4</span></div>
+</section>
+
+<section class="slide">
+  <p class="eyebrow">SLIDE 5</p><h2>Project File Structure</h2>
+  <div class="grid2">
+    <pre>shopnest-react-simple/
+├── index.html
+├── package.json
+├── vite.config.js
+└── src/
+    ├── main.jsx
+    ├── App.jsx
+    ├── productData.js
+    ├── Navbar.jsx
+    ├── Footer.jsx
+    ├── Home.jsx
+    ├── Products.jsx
+    ├── ProductCard.jsx
+    ├── ProductDetails.jsx
+    ├── Cart.jsx
+    ├── Checkout.jsx
+    ├── Account.jsx
+    └── CSS files</pre>
+    <div>
+      <p><b>index.html</b> — provides the HTML root.</p>
+      <p><b>main.jsx</b> — starts React.</p>
+      <p><b>App.jsx</b> — controls state and page selection.</p>
+      <p><b>Data and page files</b> — split features into smaller components.</p>
+    </div>
+  </div>
+  <div class="footer"><span>ShopNest</span><span>5</span></div>
+</section>
+
+<section class="slide">
+  <p class="eyebrow">SLIDE 6</p><h2>How the Application Works</h2>
+  <div class="flow">
+    <div class="box"><b>index.html</b><br/>root element</div><div class="arrow">→</div>
+    <div class="box"><b>main.jsx</b><br/>renders App</div><div class="arrow">→</div>
+    <div class="box"><b>App.jsx</b><br/>controls state</div><div class="arrow">→</div>
+    <div class="box"><b>Components</b><br/>show the pages</div>
+  </div>
+  <p style="margin-top:55px;text-align:center;color:#667267;">The browser displays React components inside the <code>&lt;div id="root"&gt;</code> element.</p>
+  <div class="footer"><span>ShopNest</span><span>6</span></div>
+</section>
+
+<section class="slide">
+  <p class="eyebrow">SLIDE 7</p><h2>Understanding <code>main.jsx</code></h2>
+  <div class="grid2">
+    <pre>import React from "react";
+import ReactDOM from "react-dom/client";
+import App from "./App";
+import "./index.css";
+
+ReactDOM.createRoot(
+  document.getElementById("root")
+).render(
+  &lt;React.StrictMode&gt;
+    &lt;App /&gt;
+  &lt;/React.StrictMode&gt;
+);</pre>
+    <div>
+      <p><b>ReactDOM</b> connects React with the browser.</p>
+      <p><b>createRoot()</b> finds the HTML root element.</p>
+      <p><b>&lt;App /&gt;</b> starts the main application component.</p>
+      <p><b>StrictMode</b> helps detect possible React mistakes during development.</p>
+    </div>
+  </div>
+  <div class="footer"><span>ShopNest</span><span>7</span></div>
+</section>
+
+<section class="slide">
+  <p class="eyebrow">SLIDE 8</p><h2>State in <code>App.jsx</code></h2>
+  <pre>const [currentPage, setCurrentPage] = useState("home");
+const [selectedProduct, setSelectedProduct] = useState(null);
+const [cart, setCart] = useState(savedCart);</pre>
+  <div class="grid3" style="margin-top:25px">
+    <div class="card"><h3>currentPage</h3><p>Stores the page to display: Home, Shop, Cart, Account, and others.</p></div>
+    <div class="card"><h3>selectedProduct</h3><p>Stores the product selected for the details page.</p></div>
+    <div class="card"><h3>cart</h3><p>Stores selected products and their quantities.</p></div>
+  </div>
+  <p style="margin-top:28px">When state changes, React automatically redraws the screen.</p>
+  <div class="footer"><span>ShopNest</span><span>8</span></div>
+</section>
+
+<section class="slide">
+  <p class="eyebrow">SLIDE 9</p><h2>Important Component Flow</h2>
+  <div class="grid2">
+    <div class="card accent">
+      <h3>Home to Product Details</h3>
+      <p><span class="number">1</span> Click a product</p>
+      <p><span class="number">2</span> viewProduct() runs</p>
+      <p><span class="number">3</span> Selected product is stored</p>
+      <p><span class="number">4</span> Page changes to details</p>
+    </div>
+    <div class="card accent">
+      <h3>Add to Cart</h3>
+      <p><span class="number">1</span> Click Add to Cart</p>
+      <p><span class="number">2</span> addToCart() runs</p>
+      <p><span class="number">3</span> Cart state is updated</p>
+      <p><span class="number">4</span> Cart count automatically changes</p>
+    </div>
+  </div>
+  <p class="speaker"><b>Stage explanation:</b> Props pass functions from App.jsx to child components. For example, the Home component receives addToCart and can call it when the button is clicked.</p>
+  <div class="footer"><span>ShopNest</span><span>9</span></div>
+</section>
+
+<section class="slide">
+  <p class="eyebrow">SLIDE 10</p><h2>Example: <code>Home.jsx</code></h2>
+  <div class="grid2">
+    <pre>function Home({
+  products,
+  onView,
+  onAdd,
+  setCurrentPage
+}) {
+  return (
+    &lt;main&gt;
+      {/* Hero section */}
+      {/* Popular products */}
+    &lt;/main&gt;
+  );
+}</pre>
+    <div>
+      <p><b>Props</b> are values received from another component.</p>
+      <ul>
+        <li><code>products</code> — product array</li>
+        <li><code>onView</code> — open product details</li>
+        <li><code>onAdd</code> — add to cart</li>
+        <li><code>setCurrentPage</code> — change page</li>
+      </ul>
+      <p>The page uses <code>slice(0, 4)</code> to show only four popular products.</p>
+    </div>
+  </div>
+  <div class="footer"><span>ShopNest</span><span>10</span></div>
+</section>
+
+<section class="slide">
+  <p class="eyebrow">SLIDE 11</p><h2>LocalStorage and Data</h2>
+  <div class="grid2">
+    <div class="card">
+      <h3>Cart</h3>
+      <pre style="font-size:14px">localStorage.setItem(
+ "shopnest-cart",
+ JSON.stringify(cart)
+);
+
+JSON.parse(
+ localStorage.getItem("shopnest-cart")
+);</pre>
+    </div>
+    <div class="card">
+      <h3>Profile</h3>
+      <pre style="font-size:14px">localStorage.setItem(
+ "shopnest-profile",
+ JSON.stringify(profile)
+);</pre>
+    </div>
+  </div>
+  <p><b>Why LocalStorage?</b> It saves information inside the browser, so it remains after refreshing. This is a frontend demo, so no database or server is used.</p>
+  <div class="footer"><span>ShopNest</span><span>11</span></div>
+</section>
+
+<section class="slide">
+  <p class="eyebrow">SLIDE 12</p><h2>Demo Presentation Plan</h2>
+  <ol>
+    <li><b>Start the project:</b> run <code>npm run dev</code></li>
+    <li>Open the Home page and explain the hero section</li>
+    <li>Open Shop and search for a product</li>
+    <li>Filter by Fashion, Electronics, or Home</li>
+    <li>Open a product details page</li>
+    <li>Add the product to the cart</li>
+    <li>Increase or decrease quantity</li>
+    <li>Open Account and save profile information</li>
+    <li>Open checkout and explain that it is a demo</li>
+  </ol>
+  <div class="footer"><span>ShopNest</span><span>12</span></div>
+</section>
+
+<section class="slide">
+  <p class="eyebrow">SLIDE 13</p><h2>Sample Stage Script</h2>
+  <p class="speaker"><b>Opening:</b> “Good morning. My project name is ShopNest. It is a responsive frontend shopping website developed using React and Vite.”</p>
+  <p class="speaker"><b>Architecture:</b> “The application starts from main.jsx. It renders App.jsx, which controls all pages and cart state. Reusable components are used for navigation, products, cart, and footer.”</p>
+  <p class="speaker"><b>Data flow:</b> “When a user clicks a button, an event function changes React state. React then updates the interface automatically.”</p>
+  <p class="speaker"><b>Ending:</b> “The project helped me understand components, props, state, events, reusable UI, responsive CSS, and browser storage.”</p>
+  <div class="footer"><span>ShopNest</span><span>13</span></div>
+</section>
+
+<section class="slide">
+  <p class="eyebrow">SLIDE 14</p><h2>Possible Viva Questions</h2>
+  <table>
+    <tr><th>Question</th><th>Short Answer</th></tr>
+    <tr><td>What is JSX?</td><td>Syntax that allows HTML-like code inside JavaScript.</td></tr>
+    <tr><td>What is a component?</td><td>A reusable piece of a React user interface.</td></tr>
+    <tr><td>What are props?</td><td>Read-only values passed from parent to child components.</td></tr>
+    <tr><td>What is useState?</td><td>A React Hook used to store and update component data.</td></tr>
+    <tr><td>What is Vite?</td><td>A frontend development and build tool.</td></tr>
+    <tr><td>Why LocalStorage?</td><td>To keep cart and profile data in the browser.</td></tr>
+  </table>
+  <div class="footer"><span>ShopNest</span><span>14</span></div>
+</section>
+
+<section class="slide">
+  <p class="eyebrow">SLIDE 15</p><h2>Conclusion</h2>
+  <ul>
+    <li>Successfully built a complete beginner-friendly React frontend</li>
+    <li>Used reusable components and clear state management</li>
+    <li>Implemented shopping, cart, profile, and demo checkout flows</li>
+    <li>Designed a responsive interface for desktop and mobile</li>
+  </ul>
+  <h1 style="margin-top:55px;color:#df8350">Thank You</h1>
+  <p class="subtitle">Questions are welcome.</p>
+  <div class="footer"><span>ShopNest</span><span>15</span></div>
+</section>
+
+</body>
+</html>
